@@ -1,0 +1,22 @@
+From: Priya Nair <priya.nair@northwind-support.example>
+To: billing@horizon-labs.example
+Date: Mon, 03 Nov 2025 09:42:11 +0530
+Subject: Refund confirmation for order HL-88421
+
+Hello Horizon Labs billing team,
+
+This is a customer support confirmation that we have processed a full refund
+for order HL-88421.
+
+Customer: Arjun Mehta
+Reason: Duplicate software license charge
+Original charge: INR 2499.00 on 2025-10-28
+Refund amount: INR 2499.00
+Refund date: 2025-11-03
+Destination: original payment method ending 4412
+
+Please update the account so the duplicate Invoice INV-2025-1044 is marked refunded.
+
+Thank you,
+Priya Nair
+Northwind Customer Support

@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime data (keep directory placeholders)
+data/processed/*.db
+data/processed/*.csv
+data/failed/*.txt
+data/raw/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/failed/.gitkeep
